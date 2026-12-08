@@ -81,7 +81,7 @@ flickr_id: # your flickr id
 github_username: # your GitHub user name
 gitlab_username: # your GitLab user name
 ieee_id: 37088549878 # your ieeexplore.ieee.org/author/id
-inspirehep_id:  # Inspire HEP author ID
+inspirehep_id: # Inspire HEP author ID
 instagram_id: # your instagram id
 kaggle_id: # your kaggle id
 keybase_username: # your keybase user name
@@ -357,11 +357,15 @@ filtered_bibtex_keywords:
     google_scholar_id,
     html,
     inspirehep_id,
+    media,
+    media_alt,
+    media_fit,
     pdf,
     poster,
     preview,
     selected,
     slides,
+    status,
     supp,
     video,
     website,

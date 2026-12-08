@@ -119,19 +119,12 @@
       "name": "SuReNav-PRO: Learning Human-Like Navigation in Semi-Static Environments via Preference-Conditioned Regional Relaxation",
       "publisher": "IEEE Transactions on Robotics (Under Review)",
       "releaseDate": "2026",
-      "media": "/assets/img/publications/surenav-pro.gif",
-      "mediaType": "image",
-      "mediaFit": "contain",
-      "mediaAlt": "Side-by-side SureNav preference-conditioned navigation comparison",
       "summary": "Develops a preference-conditioned regional relaxation method for human-like navigation in semi-static environments."
     },
     {
       "name": "Accurate Jumping Control of Wheeled-Bipedal Robots via Takeoff Velocity Matching and Torque-Optimized Force Trajectory",
       "publisher": "Robotics and Autonomous Systems (Under Review)",
       "releaseDate": "2026",
-      "media": "/assets/video/ascento_Jump.mp4",
-      "mediaType": "video",
-      "mediaAlt": "Wheeled-bipedal robot jumping experiment",
       "summary": "Presents a takeoff-velocity matching and torque-optimized force trajectory controller for accurate commanded-height jumping of a wheeled-bipedal robot."
     },
     {
@@ -139,9 +132,6 @@
       "publisher": "IEEE Access",
       "releaseDate": "2026-04-01",
       "url": "https://ieeexplore.ieee.org/abstract/document/11460162",
-      "media": "/assets/video/ascento_climb.mp4",
-      "mediaType": "video",
-      "mediaAlt": "Wheeled-bipedal robot traversing uneven terrain",
       "summary": "Presents a robust whole-body controller that enables wheeled-bipedal robots to maintain balance and locomotion in changing environments without terrain perception."
     },
     {
@@ -149,9 +139,6 @@
       "publisher": "IEEE Robotics and Automation Letters",
       "releaseDate": "2024-09-10",
       "url": "https://ieeexplore.ieee.org/abstract/document/10675435",
-      "media": "/assets/video/Simulation_result.mp4",
-      "mediaType": "video",
-      "mediaAlt": "QLSLIP periodic running simulation",
       "summary": "This paper presents a periodic running control strategy based on a modified Spring-Loaded Inverted Pendulum (SLIP) model to achieve stable running at various velocities. This model simplifies the analytical representation of the stance phase and defines the required swept angle for maintaining periodic motion during the flight phase. Using this model, we develop a feedback control system that ensures the stability of QLSLIP-based periodic locomotion, even in the presence of external disturbances."
     },
     {
@@ -159,9 +146,6 @@
       "publisher": "The Korean Society of Manufacturing Technology Engineers (KSMTE) Annual Autumn Conference",
       "releaseDate": "2023-12",
       "url": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE11674020&googleIPSandBox=false&mark=0&minRead=5&ipRange=false&b2cLoginYN=false&icstClss=040000&isPDFSizeAllowed=true&accessgl=Y&language=ko_KR&hasTopBanner=true",
-      "media": "/assets/img/ascento_stair.png",
-      "mediaType": "image",
-      "mediaAlt": "Wheeled-bipedal robot obstacle traversal experiment",
       "summary": "Using the dynamics of the SLIP model, the take-off velocity and leg length trajectories needed to achieve the desired height were determined. The robot's kinematics were then controlled to mimic the SLIP model, allowing it to track position and velocity trajectories and jump to the desired height."
     },
     {
@@ -169,9 +153,6 @@
       "publisher": "2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
       "releaseDate": "2021-09-27",
       "url": "https://ieeexplore.ieee.org/abstract/document/9636840",
-      "media": "/assets/video/four_leg.mp4",
-      "mediaType": "video",
-      "mediaAlt": "Quadruped robot ground-contact experiment",
       "summary": "Two novel coordinate systems are introduced to describe the joint space motion and the workspace differently, and the ground contact force observer is designed in the novel coordinate systems."
     },
     {
@@ -179,9 +160,6 @@
       "publisher": "International Conference on Control, Automation and Systems (ICCAS)",
       "releaseDate": "2020-10",
       "url": "https://www.dbpia.co.kr/pdf/pdfView.do?nodeId=NODE10493545",
-      "media": "/assets/video/two_leg.mp4",
-      "mediaType": "video",
-      "mediaAlt": "Dual-leg SLIP dynamics experiment",
       "summary": "Proposes a control algorithm that achieves integrated dual-SLIP dynamics while preventing asymmetric behavior between the robot legs."
     },
     {
@@ -189,10 +167,6 @@
       "publisher": "2020 IEEE 16th International Workshop on Advanced Motion Control (AMC)",
       "releaseDate": "2020-09-14",
       "url": "https://ieeexplore.ieee.org/abstract/document/9244303",
-      "media": "/assets/img/SEA2.png",
-      "mediaType": "image",
-      "mediaFit": "contain",
-      "mediaAlt": "Exploded view of the harmonic-geared series elastic actuator",
       "summary": "Develops an accurate force control algorithm that reduces the effect of torque ripple in Series Elastic Actuators (SEA)."
     },
     {
@@ -200,20 +174,12 @@
       "publisher": "2020 IEEE 16th International Workshop on Advanced Motion Control (AMC)",
       "releaseDate": "2020-09-14",
       "url": "https://ieeexplore.ieee.org/abstract/document/9244441",
-      "media": "/assets/img/SEA1.png",
-      "mediaType": "image",
-      "mediaFit": "contain",
-      "mediaAlt": "Direct-drive actuator used for impedance-rendering experiments",
       "summary": "Proposes transparent sensor-less impedance control for a low-cost direct-drive motor by measuring, analyzing, and compensating for torque ripple."
     },
     {
       "name": "Torque Ripple Estimation, Characterization and Compensation for High Torque BLDC Motor based on Multi-sine Function",
       "publisher": "19th International Conference on Control, Automation and Systems (ICCAS)",
       "releaseDate": "2019",
-      "media": "/assets/img/Actuator.png",
-      "mediaType": "image",
-      "mediaFit": "contain",
-      "mediaAlt": "High-torque BLDC actuator assembly",
       "summary": "Estimates and compensates for periodic torque ripple in a high-torque BLDC motor using a multi-sine function."
     }
   ],
