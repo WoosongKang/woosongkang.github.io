@@ -108,10 +108,10 @@
   ],
   "publications": [
     {
-      "name": "PC-SureNAV: Preference-Conditioned Superpixel Graph-based Constraint Relaxation for Navigation in Over-constrained Environment",
-      "publisher": "In Preparation",
-      "releaseDate": "2027",
-      "summary": "Develops a preference-conditioned navigation method that relaxes constraints over a superpixel graph in over-constrained environments."
+      "name": "Learning Human-Like Navigation in Semi-Static Environments via Preference-Conditioned Regional Relaxation",
+      "publisher": "W. Kang et al., IEEE Transactions on Robotics, under review",
+      "releaseDate": "2026",
+      "summary": "Develops a preference-conditioned regional relaxation method for human-like navigation in semi-static environments."
     },
     {
       "name": "Accurate Jumping Control of Wheeled-Bipedal Robots via Takeoff Velocity Matching and Torque-Optimized Force Trajectory",
