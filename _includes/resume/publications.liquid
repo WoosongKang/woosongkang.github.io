@@ -1,53 +1,69 @@
-<ul class="card-text font-weight-light list-group list-group-flush">
-  {% assign publications = data[1] | sort: 'releaseDate' | reverse %}
-  {% for content in publications %}
-    <li class="list-group-item resume-publication">
-      <div class="resume-publication-row{% unless content.media %} resume-publication-row--no-media{% endunless %}">
-        <div class="resume-publication-date">
-          {% if content.releaseDate %}
-            {% assign date = content.releaseDate | split: '-' | join: '.' %}
-          {% else %}
-            {% assign date = '' %}
-          {% endif %}
-          <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle">{{ date }}</span>
-        </div>
-
-        {% if content.media %}
-          <div class="resume-publication-media">
-            {% if content.mediaType == 'video' %}
-              <video
-                class="resume-publication-media-object resume-publication-media-object--{{ content.mediaFit | default: 'cover' }}"
-                controls
-                muted
-                playsinline
-                preload="metadata"
-                aria-label="{{ content.mediaAlt | default: content.name }}"
-              >
-                <source src="{{ content.media | relative_url }}" type="video/mp4">
-              </video>
-            {% else %}
-              <img
-                class="resume-publication-media-object resume-publication-media-object--{{ content.mediaFit | default: 'cover' }}"
-                src="{{ content.media | relative_url }}"
-                alt="{{ content.mediaAlt | default: content.name }}"
-                loading="lazy"
-              >
-            {% endif %}
-          </div>
+{% assign publications = data[1] | sort: 'releaseDate' | reverse %}
+{% assign publication_groups = 'Under Review|Published' | split: '|' %}
+{% for group in publication_groups %}
+  <section class="resume-publication-section">
+    <h4 class="resume-publication-section-title">{{ group }}</h4>
+    <ul class="card-text font-weight-light list-group list-group-flush">
+      {% for content in publications %}
+        {% assign publication_group = 'Published' %}
+        {% if content.publisher contains 'Under Review' or content.publisher contains 'under review' %}
+          {% assign publication_group = 'Under Review' %}
         {% endif %}
+        {% if publication_group == group %}
+          {% assign show_media = true %}
+          {% if publication_group == 'Under Review' %}
+            {% assign show_media = false %}
+          {% endif %}
+          <li class="list-group-item resume-publication">
+            <div class="resume-publication-row{% unless content.media and show_media %} resume-publication-row--no-media{% endunless %}">
+              <div class="resume-publication-date">
+                {% if content.releaseDate %}
+                  {% assign date = content.releaseDate | split: '-' | join: '.' %}
+                {% else %}
+                  {% assign date = '' %}
+                {% endif %}
+                <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle">{{ date }}</span>
+              </div>
 
-        <div class="resume-publication-details">
-          <h6 class="title font-weight-bold">
-            {% if content.url %}
-              <a href="{{ content.url }}">{{ content.name }}</a>
-            {% else %}
-              <span>{{ content.name }}</span>
-            {% endif %}
-          </h6>
-          <h6 class="resume-publication-publisher">{{ content.publisher }}</h6>
-          <h6 class="resume-publication-summary">{{ content.summary }}</h6>
-        </div>
-      </div>
-    </li>
-  {% endfor %}
-</ul>
+              {% if content.media and show_media %}
+                <div class="resume-publication-media">
+                  {% if content.mediaType == 'video' %}
+                    <video
+                      class="resume-publication-media-object resume-publication-media-object--{{ content.mediaFit | default: 'cover' }}"
+                      controls
+                      muted
+                      playsinline
+                      preload="metadata"
+                      aria-label="{{ content.mediaAlt | default: content.name }}"
+                    >
+                      <source src="{{ content.media | relative_url }}" type="video/mp4">
+                    </video>
+                  {% else %}
+                    <img
+                      class="resume-publication-media-object resume-publication-media-object--{{ content.mediaFit | default: 'cover' }}"
+                      src="{{ content.media | relative_url }}"
+                      alt="{{ content.mediaAlt | default: content.name }}"
+                      loading="lazy"
+                    >
+                  {% endif %}
+                </div>
+              {% endif %}
+
+              <div class="resume-publication-details">
+                <h6 class="title font-weight-bold">
+                  {% if content.url %}
+                    <a href="{{ content.url }}">{{ content.name }}</a>
+                  {% else %}
+                    <span>{{ content.name }}</span>
+                  {% endif %}
+                </h6>
+                <h6 class="resume-publication-publisher">{{ content.publisher }}</h6>
+                <h6 class="resume-publication-summary">{{ content.summary }}</h6>
+              </div>
+            </div>
+          </li>
+        {% endif %}
+      {% endfor %}
+    </ul>
+  </section>
+{% endfor %}

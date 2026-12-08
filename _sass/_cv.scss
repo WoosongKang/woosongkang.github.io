@@ -37,6 +37,17 @@ a.btncv:hover {
  * CV PUBLICATIONS styles
  *****************************/
 
+.resume-publication-section + .resume-publication-section {
+  margin-top: 2rem;
+}
+
+.resume-publication-section-title {
+  margin-bottom: 0.75rem;
+  color: var(--global-theme-color);
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
 .resume-publication-row {
   display: grid;
   grid-template-columns: 90px minmax(190px, 260px) minmax(0, 1fr);

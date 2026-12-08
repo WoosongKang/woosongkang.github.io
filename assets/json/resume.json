@@ -31,7 +31,11 @@
       "startDate": "2026",
       "endDate": "current",
       "summary": "Developing humanoid whole-body control systems in the Robust Intelligence and Robotics Lab",
-      "highlights": ["Humanoid teleoperation and motion retargeting", "Reinforcement learning-based locomotion", "Vision-Language-Action manipulation"]
+      "highlights": [
+        "Humanoid teleoperation and motion retargeting",
+        "Reinforcement learning-based locomotion",
+        "Vision-Language-Action manipulation"
+      ]
     },
     {
       "name": "KangZ Robotics",
@@ -50,7 +54,11 @@
       "startDate": "2021",
       "endDate": "2024",
       "summary": "Developed wheeled-bipedal and dual-arm robots and their locomotion and manipulation control algorithms",
-      "highlights": ["Wheeled-bipedal robot balance and jumping control", "Dual-arm robot development and control", "Novel actuator manufacturing and validation"]
+      "highlights": [
+        "Wheeled-bipedal robot balance and jumping control",
+        "Dual-arm robot development and control",
+        "Novel actuator manufacturing and validation"
+      ]
     },
     {
       "name": "Daegu Gyeongbuk Institute of Science and Technology (DGIST)",
@@ -323,25 +331,19 @@
       "name": "Programming",
       "level": "High-intermediate",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Python, C/C++, ROS, MATLAB, LabVIEW"
-      ]
+      "keywords": ["Python, C/C++, ROS, MATLAB, LabVIEW"]
     },
     {
       "name": "Simulator",
       "level": "High-intermediate",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "MATLAB/Simulink, Simscape, NVIDIA Isaac Sim/Lab, Gazebo, RaiSim"
-      ]
+      "keywords": ["MATLAB/Simulink, Simscape, NVIDIA Isaac Sim/Lab, Gazebo, RaiSim"]
     },
     {
       "name": "Miscellaneous",
       "level": "High-intermediate",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Linux, Git, SolidWorks"
-      ]
+      "keywords": ["Linux, Git, SolidWorks"]
     }
   ],
 
@@ -390,7 +392,6 @@
       "name": "Professor Yongsub Shin",
       "icon": "fa-solid fa-thumbtack",
       "reference": "He is an associate professor in the Department of Robotics Engineering at DGIST in Daegu, South Korea. He was my mentor during my undergraduate studies, and I am his teaching assistant in the master's program."
-    }    
-
+    }
   ]
 }
